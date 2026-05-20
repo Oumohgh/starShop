@@ -7,6 +7,9 @@
         "php": ">=8.2",
         "ext-ctype": "*",
         "ext-iconv": "*",
+        "doctrine/doctrine-bundle": "^3.2",
+        "doctrine/doctrine-migrations-bundle": "^4.0",
+        "doctrine/orm": "^3.6",
         "knplabs/knp-time-bundle": "^2.2",
         "php-cs-fixer/shim": "^3.46",
         "phpdocumentor/reflection-docblock": "^5.3",
@@ -79,7 +82,8 @@
     "extra": {
         "symfony": {
             "allow-contrib": false,
-            "require": "7.1.*"
+            "require": "7.1.*",
+            "docker": true
         }
     },
     "require-dev": {
