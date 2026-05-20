@@ -1,7 +1,3 @@
-# Doctrine, Symfony 7 & the Database
-
-
-[Doctrine, Symfony 7 & the Database]
 
 
 ## Setup
